@@ -43,6 +43,7 @@ I operate at the intersection of **backend data engineering** and **frontend pro
 
 * **PhD Coursework / Research Matriculation (Behavioral Economics)** – Universitas Indonesia
 * **Master of Economics** – Universitas Indonesia (Core: Data Science for Economic Policy, Advanced Econometrics)
+* * **Bachelor of Political Science** – Universitas Brawijaya
 * **Google UX Design Professional Certificate** – Coursera (Focus: Data-heavy dashboard ecosystems & responsive interface layouts)
 
 📫 **Find me at:** natashaattamimi@gmail.com
